@@ -67,12 +67,12 @@ section.part{padding:clamp(32px,4vw,56px) 0;border-top:1px solid var(--rule)}
 .tplate figcaption{text-align:center;font-style:italic;color:var(--ink2);font-size:17px;margin-top:10px}
 
 /* about the writer, near the top */
-.intro-about{border-top:1px solid var(--rule);padding:clamp(22px,2.6vw,36px) 0}
-.about-row{display:grid;grid-template-columns:clamp(130px,12vw,190px) minmax(0,1fr);gap:clamp(20px,2.6vw,40px);align-items:center;max-width:960px}
+.intro-about{border-top:1px solid var(--rule);padding:clamp(16px,1.8vw,24px) 0}
+.about-row{display:grid;grid-template-columns:clamp(150px,13vw,240px) minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,2.6vw,48px);align-items:center;max-width:none;margin:0;padding:0 clamp(14px,2.2vw,40px)}
 .portrait{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 20%;border-radius:2px;filter:saturate(.92)}
 .about-text .ch{color:var(--ox);font-size:13px;margin:0 0 6px}
 .about-text p:not(.ch){font-family:"Cormorant Garamond","EB Garamond",serif;font-size:19px;line-height:1.5;margin:0 0 8px}
-.creed{font-family:"Cormorant Garamond","EB Garamond",serif;font-style:italic;font-size:clamp(20px,1.8vw,24px);line-height:1.45;color:var(--ink);text-align:center;max-width:58ch;margin:0 auto clamp(18px,2vw,26px)}
+.creed{font-family:"Cormorant Garamond","EB Garamond",serif;font-style:italic;font-size:clamp(20px,1.7vw,25px);line-height:1.45;color:var(--ink);margin:0;padding-left:clamp(18px,2vw,32px);border-left:2px solid var(--ox)}
 
 /* story rows */
 #manifesto .wrap{max-width:none;padding:0 clamp(14px,2.2vw,40px)}
@@ -175,3 +175,8 @@ article.ch p.first::first-line{font-variant:small-caps;letter-spacing:.04em}
   article.ch p{text-align:left}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.progress{display:none}}
+
+#manifesto{padding-top:clamp(16px,1.8vw,24px)}
+@media(max-width:1000px){.about-row{grid-template-columns:clamp(110px,18vw,170px) minmax(0,1fr)}.about-row .creed{grid-column:1/-1}}
+@media(max-width:700px){.about-row{grid-template-columns:96px minmax(0,1fr);align-items:start}}
+#manifesto{padding-top:0}#manifesto article.story:first-of-type{border-top:0}
