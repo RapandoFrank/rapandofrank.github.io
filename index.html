@@ -3,190 +3,122 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Rapando Franklin — Works</title>
+<title>Rapando Franklin — The Unkept Bargain</title>
+<meta name="description" content="The Unkept Bargain: a manifesto on Kenya, its citizens and the settlement of 2010, by Rapando Franklin, independent researcher and writer on governance and public policy in Kenya.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
-<style>
-/* VOICE: a researcher's reading room — quiet, exact, confident.
-   PICTURE: the map of Kenya rendered as skin with a faint healed scar, initials RF set inside.
-   COLOUR and TYPE: warm nude ground, deep brown ink, oxblood accent; Source Serif 4 + Inter.
-   LAYOUT: map band; featured works as ruled entries; essays list; short about; footer. */
-:root{color-scheme:light;
-  --bg:light-dark(#fbf7f2,#17130f);--ink:light-dark(#2a201a,#efe6dc);--ink2:light-dark(#5c4d42,#c2b3a5);
-  --rule:light-dark(#e6d9cb,#352b23);--hero:light-dark(#e9d6c3,#2a211b);--heroInk:light-dark(#2a201a,#f3e9de);
-  --heroInk2:light-dark(#5c4a3d,#cdbcab);--wall:light-dark(#dcc3ab,#3a2e25);--book:light-dark(#d1b69c,#463830);
-  --shelf:light-dark(#8a6f5a,#6b5444);--red:light-dark(#9c2a22,#e5776d);
-  --s1:#2f5d50;--s2:#8a5a1e;--s3:#7a3b2e;--paper:light-dark(#f3e9de,#211a15)}
-
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-a{color:var(--red);text-underline-offset:3px}
-:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:2px}
-.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
-.in{max-width:1120px;margin:0 auto}
-h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0}
-
-/* hero: the map in skin with initials */
-.hero{position:relative;background:var(--hero);min-height:clamp(420px,80vh,780px);padding:0}
-.mark{position:absolute;left:clamp(10px,1.4vw,28px);top:clamp(6px,1vw,18px);width:clamp(150px,23vw,420px);container-type:inline-size}
-.mark img{display:block;width:100%;height:auto}
-.mark span{position:absolute;left:44%;top:31%;transform:translate(-50%,-50%);font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-size:27cqw;letter-spacing:.02em;line-height:1;color:rgba(240,222,204,.66);text-shadow:0 1px 1px rgba(42,32,26,.4);user-select:none}
-.title{position:absolute;inset:0;display:grid;place-items:center;padding:0 6vw;text-align:center}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-
-/* sections */
-.works h2,.essays h2,.about h2{font-size:clamp(30px,3.6vw,40px)}
-.intro{color:var(--ink2);margin:12px 0 0;max-width:62ch}
-.list{margin:36px 0 0;padding:0;list-style:none;border-top:2px solid var(--ink)}
-.w{display:grid;grid-template-columns:150px minmax(0,1fr) 200px;gap:20px 36px;padding:32px 0;border-bottom:1px solid var(--rule)}
-.meta{font-size:14px;color:var(--ink2);line-height:1.5}
-.meta span{display:block}.meta .k{color:var(--ink);font-weight:600}
-.w h3{font-size:clamp(24px,2.6vw,30px)}
-.w h3 a,.e h3 a{color:var(--ink);text-decoration:none}
-.w h3 a:hover,.e h3 a:hover{color:var(--red)}
-.dek{font-family:"Source Serif 4",Georgia,serif;font-style:italic;font-size:18.5px;color:var(--ink2);margin:8px 0 14px;max-width:60ch}
-.w p{margin:0 0 12px;max-width:64ch}
-.num{align-self:start;background:var(--paper);padding:16px 18px;border-radius:3px}
-.num .v{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(34px,4vw,44px);font-weight:600;line-height:1;color:var(--red);font-variant-numeric:tabular-nums}
-.num .l{font-size:13.5px;color:var(--ink2);margin-top:8px;line-height:1.4}
-.links{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:6px}
-.links a{font-weight:500;font-size:15px;display:inline-flex;align-items:center;min-height:44px}
-
-/* essays */
-.essays{background:var(--paper)}
-.ehead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 24px}
-.ehead a{font-weight:500;font-size:15px;display:inline-flex;align-items:center;min-height:44px}
-.elist{margin:28px 0 0;padding:0;list-style:none;border-top:2px solid var(--ink)}
-.e{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 36px;padding:22px 0;border-bottom:1px solid var(--rule)}
-.e time{font-size:14px;color:var(--ink2);white-space:nowrap;padding-top:4px}
-.e h3{font-size:clamp(20px,2.1vw,24px)}
-.e p{margin:6px 0 0;color:var(--ink2);max-width:66ch}
-
-/* about */
-.about .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,64px)}
-.about p{margin:0 0 16px;max-width:64ch}
-.areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:24px}
-.areas div{background:var(--bg);padding:16px 18px}
-.areas b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:18px;margin-bottom:4px}
-.areas span{font-size:14.5px;color:var(--ink2)}
-footer{border-top:1px solid var(--rule);font-size:14px;color:var(--ink2)}
-footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
-
-@media(max-width:600px){.hero{min-height:360px}}
-@media(max-width:820px){
-  .w{grid-template-columns:1fr;gap:14px}
-  .meta{display:flex;flex-wrap:wrap;gap:4px 16px}
-  .meta .k{display:inline}
-  .num{display:flex;gap:14px;align-items:baseline}
-  .num .l{margin:0}
-  .e{grid-template-columns:1fr;gap:2px}
-  .about .in{grid-template-columns:1fr}
-}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Cormorant+SC:wght@500&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header class="band hero">
-  <h1 class="sr">Rapando Franklin — independent researcher and writer on public policy, governance and political life in Kenya</h1>
+<header class="cover" id="top">
+  <div class="bar"><nav aria-label="Sections"><a href="#manifesto">Manifesto</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div>
   <div class="mark">
-    <img src="kenya-rf.webp" width="664" height="800" alt="Map of Kenya rendered as human skin, with a faint healed scar at its centre">
+    <img src="kenya-rf.webp" width="664" height="800" alt="Map of Kenya rendered as human skin, with a healed scar near its centre">
     <span aria-hidden="true">RF</span>
   </div>
-  <div class="title"><!-- title goes here, centred on the page --></div>
+  <div class="inner">
+    <div class="rule"></div>
+    <p class="by sc">A manifesto by Rapando Franklin</p>
+    <h1>The Unkept Bargain</h1>
+    <p class="subt">Kenya, its citizens, and the settlement of 2010</p>
+    <span class="star" aria-hidden="true">✦</span>
+    <div class="cta">
+      <a class="btn" href="manifesto.html">Read the manifesto</a>
+      <a class="quiet" href="the-unkept-bargain.pdf">Download the PDF · 12 pages</a>
+    </div>
+  </div>
+  <a class="scroll sc" href="#manifesto">Contents ↓</a>
 </header>
 
 <main>
-<section class="band works" id="works">
-  <div class="in">
-    <h2>Selected works</h2>
-    <p class="intro">Research on what the Kenyan state writes down and what it leaves out, and a story about our relationship with nature.</p>
+<section class="part" id="manifesto">
+  <div class="wrap">
+    <div class="head"><span class="num sc">I</span><h2>The manifesto</h2>
+      <p>Eleven chapters on a settlement that neither the state nor its citizens kept, and the lawful work of keeping it.</p></div>
+    <blockquote class="claim">Kenya is not a mature democracy sliding backwards. It is a country that wrote a demanding settlement, began to build it, and stopped halfway up the scaffolding.<cite class="sc">From the introduction</cite></blockquote>
+    <ol class="toc">
+<li><a href="manifesto.html#ch-i"><span class="n sc">I</span><span class="t">Introduction</span></a></li>
+<li><a href="manifesto.html#ch-ii"><span class="n sc">II</span><span class="t">Where I come from</span><span class="s">when politics had a name</span></a></li>
+<li><a href="manifesto.html#ch-iii"><span class="n sc">III</span><span class="t">The psychology of the camp I belonged to</span></a></li>
+<li><a href="manifesto.html#ch-iv"><span class="n sc">IV</span><span class="t">The night of the soul</span><span class="s">from grievance to assignment</span></a></li>
+<li><a href="manifesto.html#ch-v"><span class="n sc">V</span><span class="t">The bargain and how it broke</span></a></li>
+<li><a href="manifesto.html#ch-vi"><span class="n sc">VI</span><span class="t">Home</span><span class="s">the participation ritual and the absent constituent</span></a></li>
+<li><a href="manifesto.html#ch-vii"><span class="n sc">VII</span><span class="t">Law, results and legitimacy</span></a></li>
+<li><a href="manifesto.html#ch-viii"><span class="n sc">VIII</span><span class="t">Intelligence in the gap</span></a></li>
+<li><a href="manifesto.html#ch-ix"><span class="n sc">IX</span><span class="t">Why the usual remedies fail, and what follows</span></a></li>
+<li><a href="manifesto.html#ch-x"><span class="n sc">X</span><span class="t">Strategy</span><span class="s">a lawful programme for keeping the bargain</span></a></li>
+<li><a href="manifesto.html#ch-xi"><span class="n sc">XI</span><span class="t">Final note</span></a></li>
+    </ol>
+    <p class="after"><a class="btn" href="manifesto.html">Begin reading</a></p>
+  </div>
+</section>
 
-    <ol class="list">
-      <li class="w" id="w1">
-        <div class="meta"><span class="k">Research report</span><span>September 2026</span><span>Public policy</span></div>
+<section class="part" id="work">
+  <div class="wrap">
+    <div class="head"><span class="num sc">II</span><h2>Work</h2>
+      <p>Research and writing that tests claims against the record.</p></div>
+    <ol class="works">
+      <li class="work">
+        <span class="n sc">01</span>
         <div>
+          <p class="kind sc">Research report · September 2026</p>
           <h3><a href="https://claude.ai/artifact/DA3cszaePQ8eZgBEwUqRAK">What Kenya's policy shelf actually holds</a></h3>
-          <p class="dek">Kenya Policy Register 2020–2026</p>
-          <p>A document-by-document census of the national government's policy instruments issued, revised or drafted between 1 January 2020 and 8 September 2026, traced ministry by ministry against the current government structure. Sessional papers, sector policies, strategies, action plans and frameworks are each kept as separate entries, so a policy and its implementation plan are never folded into one.</p>
-          <p>The register is built for auditability over length: where a document's status could not be settled, or a document could not be found at all, it says so instead of filling the gap.</p>
-          <div class="links">
-            <a href="https://claude.ai/artifact/DA3cszaePQ8eZgBEwUqRAK">Read the findings →</a>
-            <a href="https://claude.ai/artifact/58uzkCBvmFwKZnjcwEz1MF">Search the full register →</a>
-          </div>
+          <p>A document-by-document census of national government policy instruments issued, revised or drafted between January 2020 and September 2026, traced ministry by ministry. Where a status could not be settled, or a document could not be found, the register says so instead of filling the gap.</p>
+          <div class="go"><a href="https://claude.ai/artifact/DA3cszaePQ8eZgBEwUqRAK">Read the findings</a><a href="https://claude.ai/artifact/58uzkCBvmFwKZnjcwEz1MF">Search the register</a></div>
         </div>
-        <div class="num"><div class="v">767</div><div class="l">documents evidenced across 27 ministries and bodies; 201 more sought and recorded as not found</div></div>
+        <div class="fig"><div class="v">767</div><div class="l">documents evidenced across 27 ministries and bodies</div></div>
       </li>
-
-      <li class="w" id="w2">
-        <div class="meta"><span class="k">Story</span><span>July 2019</span><span>Published by Youth4Nature</span></div>
+      <li class="work">
+        <span class="n sc">02</span>
         <div>
-          <h3><a href="https://www.youth4nature.org/stories/give-what-it-gave">Give What It Gave</a></h3>
-          <p class="dek">A fable about a community, a rock, and what happens when a chief builds a wall around nature</p>
-          <p>A community of farmers, gatherers and fishers lives around Mali, a great rock that stores their harvest, hosts their cultural nights and carries their moral teaching. When a new chief walls it in, the rock rolls free, breaking the wall and the plantations before settling in the river.</p>
-          <p>The story reads the climate crisis as the result of interfering with nature's foundations, and puts the way back in a community's shared lessons and resources. It appeared in Youth4Nature's storytelling series for the African region.</p>
-          <div class="links"><a href="https://www.youth4nature.org/stories/give-what-it-gave">Read on Youth4Nature ↗</a></div>
+          <p class="kind sc">Essays · Substack · 2026</p>
+          <h3><a href="https://rapando.substack.com/">Essays on Kenyan political life</a></h3>
+          <p>Shorter pieces on party politics, elections and national unity.</p>
+          <ul class="essays">
+<li><time datetime="2026-03-21">21 March 2026</time><a href="https://rapando.substack.com/p/tuko-kadi-might-be-setting-us-up">&#x27;Tuko Kadi&#x27; might be setting us up for a &#x27;Get over it&#x27; moment</a></li>
+<li><time datetime="2026-03-09">9 March 2026</time><a href="https://rapando.substack.com/p/men-stop-the-wantam-halt-the-tutam">Men: Stop the Wantam, Halt the Tutam, and Save Kenya</a></li>
+<li><time datetime="2026-03-08">8 March 2026</time><a href="https://rapando.substack.com/p/the-limits-of-national-unity">The Limits of National Unity</a></li>
+<li><time datetime="2026-02-24">24 February 2026</time><a href="https://rapando.substack.com/p/the-ideological-vacuum-in-kenyan">The Ideological Vacuum in Kenyan Party Politics</a></li>
+          </ul>
         </div>
-        <div class="num"><div class="v">2019</div><div class="l">published in Youth4Nature's storytelling series, African region</div></div>
+        <div class="fig"><div class="v">4</div><div class="l">essays on party ideology, elections and unity</div></div>
+      </li>
+      <li class="work">
+        <span class="n sc">03</span>
+        <div>
+          <p class="kind sc">Story · Youth4Nature · July 2019</p>
+          <h3><a href="https://www.youth4nature.org/stories/give-what-it-gave">Give What It Gave</a></h3>
+          <p>A fable about a community, the great rock at its centre, and what follows when a new chief builds a wall around it. It reads the climate crisis as the cost of interfering with nature's foundations.</p>
+          <div class="go"><a href="https://www.youth4nature.org/stories/give-what-it-gave">Read on Youth4Nature</a></div>
+        </div>
+        <div class="fig"><div class="v">2019</div><div class="l">published in Youth4Nature's storytelling series</div></div>
       </li>
     </ol>
   </div>
 </section>
 
-<section class="band essays" id="essays">
-  <div class="in">
-    <div class="ehead">
-      <div>
-        <h2>Essays on Substack</h2>
-        <p class="intro">Shorter pieces on Kenyan party politics, elections and national unity.</p>
-      </div>
-      <a href="https://rapando.substack.com/">Subscribe on Substack ↗</a>
+<section class="part" id="about">
+  <div class="wrap">
+    <div class="head"><span class="num sc">III</span><h2>About</h2></div>
+    <div class="prose">
+      <p>I am an independent researcher and writer from Funyula, in Busia County, working between home and Nairobi. My work is on how Kenya is governed: the documents the state produces, the participation the Constitution promises, and the trust that citizens place, or refuse to place, in public institutions.</p>
+      <p>I trained as an electrical and telecommunications engineer and spent several years in software quality and reliability before turning to public policy. The habit I kept from that work is the one the manifesto asks of every reader: test every claim, beginning with your own, and give the opposing argument its full strength before answering it.</p>
     </div>
-    <ol class="elist">
-      <li class="e">
-        <time datetime="2026-03-21">21 March 2026</time>
-        <div><h3><a href="https://rapando.substack.com/p/tuko-kadi-might-be-setting-us-up">'Tuko Kadi' might be setting us up for a 'Get over it' moment</a></h3>
-        <p>What one argument, and the decision around it, reveals about how electoral processes are designed.</p></div>
-      </li>
-      <li class="e">
-        <time datetime="2026-03-09">9 March 2026</time>
-        <div><h3><a href="https://rapando.substack.com/p/men-stop-the-wantam-halt-the-tutam">Men: Stop the Wantam, Halt the Tutam, and Save Kenya</a></h3>
-        <p>Why men must resist the circus of rallies, reject dependency and restore society from mediocrity.</p></div>
-      </li>
-      <li class="e">
-        <time datetime="2026-03-08">8 March 2026</time>
-        <div><h3><a href="https://rapando.substack.com/p/the-limits-of-national-unity">The Limits of National Unity</a></h3>
-        <p>The politics of balance in a tribally and religiously fragmented nation.</p></div>
-      </li>
-      <li class="e">
-        <time datetime="2026-02-24">24 February 2026</time>
-        <div><h3><a href="https://rapando.substack.com/p/the-ideological-vacuum-in-kenyan">The Ideological Vacuum in Kenyan Party Politics</a></h3>
-        <p>How the absence of clear political ideologies is costing the nation.</p></div>
-      </li>
-    </ol>
   </div>
 </section>
 
-<section class="band about" id="about">
-  <div class="in">
-    <h2>About</h2>
-    <div>
-      <p>I research and write on how Kenya is governed: the documents the state produces, the trust citizens place in its institutions, and the narratives through which legitimacy is won or lost. I write shorter essays on party politics, elections and national unity on Substack.</p>
-      <p>I came to this work from engineering. I trained in Electrical and Telecommunication Engineering at Multimedia University of Kenya and spent several years in software quality and reliability, leading test teams and building feedback analysis with natural language processing. That training shows in how I research: evidence is tagged, gaps are named, and nothing is called complete until it has been checked.</p>
-      <div class="areas">
-        <div><b>Governance &amp; trust</b><span>Institutional legitimacy, intelligence oversight, public suspicion</span></div>
-        <div><b>Public policy</b><span>National policy architecture and implementation</span></div>
-        <div><b>Political life</b><span>Party ideology, elections and national unity</span></div>
-      </div>
-    </div>
+<section class="part contact" id="contact">
+  <div class="wrap">
+    <div class="head"><span class="num sc">IV</span><h2>Contact</h2>
+      <p>For research, writing and conversations about the work.</p></div>
+    <a class="mail" href="mailto:rapandofrunk10@gmail.com">rapandofrunk10@gmail.com</a>
+    <div class="links"><a href="https://rapando.substack.com/">Substack</a><a href="the-unkept-bargain.pdf">The manifesto (PDF)</a></div>
   </div>
 </section>
 </main>
 
-<footer class="band">
-  <div class="in"><span>© 2026 Rapando Franklin</span><span><a href="https://rapando.substack.com/">Substack</a> · Nairobi, Kenya</span></div>
-</footer>
-
+<footer><span class="star" aria-hidden="true">✦</span><p>© 2026 Rapando Franklin · Funyula · Nairobi</p></footer>
 </body>
 </html>
