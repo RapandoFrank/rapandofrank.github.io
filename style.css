@@ -92,6 +92,11 @@ section.part{padding:clamp(56px,8vw,112px) 0;border-top:1px solid var(--rule)}
 .contact .links a{display:inline-flex;align-items:center;min-height:44px}
 footer{border-top:1px solid var(--rule);padding:26px 0 40px;text-align:center;color:var(--ink3);font-size:15px}
 
+/* plates */
+.plate{margin:6px calc(50% - min(48vw,500px)) 40px;max-width:none}
+.plate img{display:block;width:100%;height:auto;border-radius:2px}
+.plate figcaption{text-align:center;font-style:italic;color:var(--ink2);font-size:17px;margin:14px auto 0;max-width:56ch;text-indent:0}
+
 /* reading page */
 .progress{position:fixed;top:0;left:0;height:2px;width:100%;background:var(--ox);transform-origin:0 50%;transform:scaleX(0);z-index:5}
 .back{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;padding:clamp(14px,2vw,26px) max(4vw,18px);font-size:16px}

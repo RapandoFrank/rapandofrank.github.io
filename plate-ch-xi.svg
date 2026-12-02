@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="A lone figure walking up a path toward the dawn, a few paces ahead of a line of footprints">
+<title>A lone figure walking up a path toward the dawn, a few paces ahead of a line of footprints</title>
+<defs><linearGradient id="sky11" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2432"/><stop offset=".55" stop-color="#8d6a6a"/><stop offset=".85" stop-color="#e8b98e"/><stop offset="1" stop-color="#f3d9b3"/></linearGradient>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .07 0"/></filter>
+</defs>
+<rect width="1200" height="600" fill="url(#sky11)"/>
+<circle cx="600" cy="436" r="64" fill="#f6dcae"/>
+<path d="M0,600 L0,429 C46,429 46,427 92,427 C138,427 138,423 185,423 C231,423 231,437 277,437 C323,437 323,420 369,420 C415,420 415,430 462,430 C508,430 508,438 554,438 C600,438 600,422 646,422 C692,422 692,431 738,431 C785,431 785,432 831,432 C877,432 877,421 923,421 C969,421 969,428 1015,428 C1062,428 1062,434 1108,434 C1154,434 1154,429 1200,429 L1200,600 Z" fill="#3a2a2a"/>
+<path d="M0,600 L0,440 C300,434 900,434 1200,440 L1200,600 Z" fill="#1f1a15"/>
+<path d="M560,600 L594,440 L606,440 L660,600 Z" fill="#3a3029"/>
+<ellipse cx="612.5" cy="592.0" rx="7.5" ry="13.8" fill="#7b1f1c" opacity="0.55"/><ellipse cx="594.7" cy="578.0" rx="6.9" ry="12.6" fill="#7b1f1c" opacity="0.51"/><ellipse cx="620.7" cy="564.0" rx="6.3" ry="11.6" fill="#7b1f1c" opacity="0.46"/><ellipse cx="602.4" cy="550.0" rx="5.7" ry="10.4" fill="#7b1f1c" opacity="0.42"/><ellipse cx="620.1" cy="536.0" rx="5.1" ry="9.3" fill="#7b1f1c" opacity="0.38"/><ellipse cx="602.1" cy="522.0" rx="4.5" ry="8.2" fill="#7b1f1c" opacity="0.33"/><ellipse cx="613.0" cy="508.0" rx="3.9" ry="7.1" fill="#7b1f1c" opacity="0.29"/><ellipse cx="597.5" cy="494.0" rx="3.3" ry="6.0" fill="#7b1f1c" opacity="0.24"/><ellipse cx="604.5" cy="480.0" rx="2.7" ry="4.9" fill="#7b1f1c" opacity="0.20"/>
+<path d="M593.9,470.0 L595.9,429.1 L600.0,429.1 L598.5,470.0 Z M602.0,468.0 L600.5,429.1 L604.6,429.1 L606.6,466.9 Z" fill="#1f1a15"/><path d="M591.8,431.2 Q590.8,412.8 593.4,398.4 Q600.0,394.4 606.6,398.4 Q609.2,412.8 608.2,431.2 Z" fill="#1f1a15"/><path d="M592.3,400.5 Q587.7,413.8 589.3,426.0 L592.3,426.0 Q592.8,414.8 595.4,402.5 Z M607.7,400.5 Q611.8,412.8 611.2,423.0 L608.2,424.0 Q607.2,413.8 604.6,402.5 Z" fill="#1f1a15"/><rect x="598.0" y="392.3" width="4.1" height="6.1" fill="#1f1a15"/><circle cx="600.0" cy="387.2" r="6.6" fill="#1f1a15"/>
+<rect width="1200" height="600" filter="url(#grain)"/>
+</svg>

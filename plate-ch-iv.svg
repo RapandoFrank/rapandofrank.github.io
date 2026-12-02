@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="A boy in silhouette on a dark hill, looking up at a single star">
+<title>A boy in silhouette on a dark hill, looking up at a single star</title>
+<defs><linearGradient id="sky4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#04060b"/><stop offset=".6" stop-color="#0c1322"/><stop offset=".88" stop-color="#1f2a40"/><stop offset="1" stop-color="#2a3550"/></linearGradient>
+<radialGradient id="glow4" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6e3" stop-opacity=".55"/><stop offset=".25" stop-color="#e9dcc0" stop-opacity=".18"/><stop offset="1" stop-color="#e9dcc0" stop-opacity="0"/></radialGradient>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .07 0"/></filter>
+</defs>
+<rect width="1200" height="600" fill="url(#sky4)"/>
+<circle cx="868" cy="118" r="110" fill="url(#glow4)"/>
+<path d="M868,102 L871,115 L884,118 L871,121 L868,134 L865,121 L852,118 L865,115 Z" fill="#fff8ea"/>
+<circle cx="868" cy="118" r="3.2" fill="#ffffff"/>
+<path d="M0,600 L0,460 C46,460 46,456 92,456 C138,456 138,466 185,466 C231,466 231,458 277,458 C323,458 323,454 369,454 C415,454 415,466 462,466 C508,466 508,485 554,485 C600,485 600,481 646,481 C692,481 692,480 738,480 C785,480 785,460 831,460 C877,460 877,471 923,471 C969,471 969,462 1015,462 C1062,462 1062,458 1108,458 C1154,458 1154,456 1200,456 L1200,600 Z" fill="#0e131c"/>
+<path d="M0,600 L0,540 C160,520 280,488 380,486 C520,484 700,530 1200,522 L1200,600 Z" fill="#06080c"/>
+<ellipse cx="384.3" cy="304.1" rx="19.8" ry="22.4" transform="rotate(-38 384.3 304.1)" fill="#05070a"/><path d="M397.2,291.2 L407.5,281.5 L403.6,297.6 Z" fill="#05070a"/><path d="M399.4,302.0 L405.8,304.1 L397.2,312.7 Z" fill="#05070a"/><path d="M367.1,282.6 L375.7,275.1 L380.0,284.8 Z" fill="#05070a"/><path d="M373.6,317.0 L390.8,314.9 L389.7,332.1 L372.5,332.1 Z" fill="#05070a"/><path d="M358.5,332.1 Q380.0,323.5 397.2,332.1 Q401.5,360.0 401.5,394.4 L358.5,394.4 Q354.2,360.0 358.5,332.1 Z" fill="#05070a"/><path d="M364.9,336.4 Q354.2,364.3 360.6,392.2 L369.2,394.4 Q364.9,366.4 373.6,340.6 Z" fill="#05070a"/><circle cx="363.9" cy="396.6" r="5.6" fill="#05070a"/><path d="M358.5,392.2 L401.5,392.2 L400.4,418.1 L383.2,418.1 L380.0,409.4 L376.8,418.1 L358.5,418.1 Z" fill="#05070a"/><path d="M384.3,415.9 L397.2,415.9 L398.3,482.6 L387.5,482.6 Z" fill="#05070a"/><path d="M361.7,415.9 L374.6,415.9 L372.5,482.6 L361.7,482.6 Z" fill="#05070a"/><path d="M386.4,479.3 L407.9,479.3 L410.1,489.0 L386.4,489.0 Z" fill="#05070a"/><path d="M360.6,479.3 L380.0,479.3 L382.1,489.0 L360.6,489.0 Z" fill="#05070a"/>
+<rect width="1200" height="600" filter="url(#grain)"/>
+</svg>
