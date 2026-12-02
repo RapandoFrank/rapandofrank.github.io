@@ -1,19 +1,19 @@
 /* VOICE: the manifesto itself — calm, exact, first-person, nothing shouted.
    IDEA: the site is the book's binding: cover, contents, the work that follows from it.
    PICTURE: the map of Kenya in skin with a healed scar and RF, in the corner like an author's mark.
-   COLOUR and TYPE: the PDF's cream paper, warm black ink, one oxblood; EB Garamond with Cormorant small caps.
+   COLOUR and TYPE: the PDF's cream paper, warm black ink, one oxblood; EB Garamond throughout, 500 body, 600 headings.
    LAYOUT: cover screen; contents; numbered work; short about; contact. Reading page mirrors the PDF. */
 :root{color-scheme:light;
-  --paper:#f5f1e7;--paper2:#ede7d9;--ink:#1f1a15;--ink2:#5b5148;--ink3:#7a6f64;
+  --paper:#f5f1e7;--paper2:#ede7d9;--ink:#1f1a15;--ink2:#4a4038;--ink3:#5f554b;
   --rule:#ddd3c3;--ox:#7b1f1c;--ox2:#5f1714}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:24px}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "EB Garamond",Garamond,"Times New Roman",serif;overflow-x:clip;-webkit-font-smoothing:antialiased;font-variant-numeric:oldstyle-nums}
+body{margin:0;background:var(--paper);color:var(--ink);font:500 18px/1.6 "EB Garamond",Garamond,"Times New Roman",serif;overflow-x:clip;-webkit-font-smoothing:antialiased;font-variant-numeric:oldstyle-nums}
 a{color:var(--ox);text-decoration-thickness:1px;text-underline-offset:3px}
 a:hover{color:var(--ox2)}
 :focus-visible{outline:2px solid var(--ox);outline-offset:3px;border-radius:2px}
-h1,h2,h3{font-weight:500;line-height:1.08;text-wrap:balance;margin:0}
-.sc{font-family:"Cormorant SC","EB Garamond",serif;font-weight:500;letter-spacing:.14em}
+h1,h2,h3{font-weight:600;line-height:1.08;text-wrap:balance;margin:0}
+.sc{font-family:"EB Garamond",serif;font-weight:600;font-variant:all-small-caps;letter-spacing:.1em}
 .star{color:var(--ox);font-size:14px;line-height:1;display:block;text-align:center}
 .rule{width:132px;height:1px;background:var(--ox);margin:0 auto}
 .wrap{max-width:1080px;margin:0 auto;padding:0 max(5vw,20px)}
@@ -41,7 +41,7 @@ h1,h2,h3{font-weight:500;line-height:1.08;text-wrap:balance;margin:0}
 .btn{display:inline-flex;align-items:center;min-height:42px;padding:0 22px;background:var(--ox);color:var(--paper);text-decoration:none;font-size:16px;border-radius:2px;transition:background .2s}
 .btn:hover{background:var(--ox2);color:var(--paper)}
 .quiet{font-size:15px;color:var(--ink2);display:inline-flex;align-items:center;min-height:44px}
-.cover .scroll{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);font-size:13px;color:var(--ink3);text-decoration:none}
+.cover .scroll{display:none;position:absolute;bottom:8px;left:50%;transform:translateX(-50%);font-size:13px;color:var(--ink3);text-decoration:none}
 
 /* sections */
 section.part{padding:clamp(32px,4vw,56px) 0;border-top:1px solid var(--rule)}
@@ -68,20 +68,19 @@ section.part{padding:clamp(32px,4vw,56px) 0;border-top:1px solid var(--rule)}
 
 /* about the writer, near the top */
 .intro-about{border-top:1px solid var(--rule);padding:clamp(16px,1.8vw,24px) 0}
-.about-row{display:grid;grid-template-columns:clamp(150px,13vw,240px) minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,2.6vw,48px);align-items:center;max-width:none;margin:0;padding:0 clamp(14px,2.2vw,40px)}
+.about-row{display:grid;grid-template-columns:clamp(150px,13vw,240px) minmax(0,1fr);gap:clamp(20px,2.6vw,48px);align-items:center;max-width:none;margin:0;padding:0 clamp(14px,2.2vw,40px)}
 .portrait{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 20%;border-radius:2px;filter:saturate(.92)}
-.about-text .ch{color:var(--ox);font-size:13px;margin:0 0 6px}
-.about-text p:not(.ch){font-family:"Cormorant Garamond","EB Garamond",serif;font-size:19px;line-height:1.5;margin:0 0 8px}
-.creed{font-family:"Cormorant Garamond","EB Garamond",serif;font-style:italic;font-size:clamp(20px,1.7vw,25px);line-height:1.45;color:var(--ink);margin:0;padding-left:clamp(18px,2vw,32px);border-left:2px solid var(--ox)}
+.about-text .ch,.gist .ch{color:var(--ox);font-size:16px;margin:0 0 6px}
+.about-text p:not(.ch),.gist p:not(.ch){font-size:18px;line-height:1.6;margin:0 0 8px;color:var(--ink)}
+.creed-band{border-top:1px solid var(--rule);padding:clamp(12px,1.4vw,18px) clamp(14px,2.2vw,40px)}
+.creed{font-style:italic;font-weight:500;font-size:clamp(20px,1.6vw,23px);line-height:1.45;color:var(--ink);margin:0;padding-left:16px;border-left:2px solid var(--ox)}
 
 /* story rows */
 #manifesto .wrap{max-width:none;padding:0 clamp(14px,2.2vw,40px)}
 .story{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,3.2vw,56px);align-items:center;padding:clamp(18px,2vw,28px) 0;border-top:1px solid var(--rule)}
 .gist{max-width:640px;padding-top:4px}
 .story img{display:block;width:100%;height:auto;aspect-ratio:3/2;max-height:400px;object-fit:cover;border-radius:2px}
-.gist .ch{color:var(--ox);font-size:13px;margin:0 0 4px}
-.gist h3{font-family:"Cormorant Garamond","EB Garamond",serif;font-weight:600;font-size:clamp(24px,2vw,28px);margin:0 0 8px}
-.gist p:not(.ch){font-family:"Cormorant Garamond","EB Garamond",serif;font-size:19px;line-height:1.45;margin:0 0 8px;color:var(--ink)}
+.gist h3,.work h3{font-size:clamp(22px,1.8vw,26px);margin:0 0 8px}
 .gist a{font-size:16px;display:inline-flex;align-items:center;min-height:44px}
 
 /* work */
@@ -89,7 +88,6 @@ section.part{padding:clamp(32px,4vw,56px) 0;border-top:1px solid var(--rule)}
 .work{display:grid;grid-template-columns:4em minmax(0,1fr) 210px;gap:12px 36px;padding:22px 0;border-bottom:1px solid var(--rule)}
 .work .n{color:var(--ox);font-size:16px;padding-top:6px}
 .work .kind{font-size:13px;color:var(--ink3);margin:0 0 6px}
-.work h3{font-size:clamp(21px,1.8vw,24px)}
 .work h3 a{color:var(--ink);text-decoration:none}
 .work h3 a:hover{color:var(--ox)}
 .work p{margin:10px 0 0;max-width:62ch}
@@ -169,7 +167,7 @@ article.ch p.first::first-line{font-variant:small-caps;letter-spacing:.04em}
   .bar nav{gap:0 18px;font-size:15px;justify-content:center}
   .mark{position:relative;left:auto;top:auto;width:150px;margin:6px auto 0}
   .cover{min-height:auto;padding:22px 20px 72px}
-  .cover .scroll{display:none}
+  .cover .scroll{display:none;display:none}
   .toc{grid-template-columns:minmax(0,1fr)}
   .essays li{grid-template-columns:minmax(0,1fr)}
   article.ch p{text-align:left}
@@ -177,6 +175,6 @@ article.ch p.first::first-line{font-variant:small-caps;letter-spacing:.04em}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.progress{display:none}}
 
 #manifesto{padding-top:clamp(16px,1.8vw,24px)}
-@media(max-width:1000px){.about-row{grid-template-columns:clamp(110px,18vw,170px) minmax(0,1fr)}.about-row .creed{grid-column:1/-1}}
+.creed{font-style:italic;font-weight:500;font-size:clamp(20px,1.6vw,23px);line-height:1.45;color:var(--ink);margin:0;padding-left:16px;border-left:2px solid var(--ox)}}
 @media(max-width:700px){.about-row{grid-template-columns:96px minmax(0,1fr);align-items:start}}
 #manifesto{padding-top:0}#manifesto article.story:first-of-type{border-top:0}
