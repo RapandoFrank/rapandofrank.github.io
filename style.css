@@ -178,3 +178,34 @@ article.ch p.first::first-line{font-variant:small-caps;letter-spacing:.04em}
 .creed{font-style:italic;font-weight:500;font-size:clamp(20px,1.6vw,23px);line-height:1.45;color:var(--ink);margin:0;padding-left:16px;border-left:2px solid var(--ox)}}
 @media(max-width:700px){.about-row{grid-template-columns:96px minmax(0,1fr);align-items:start}}
 #manifesto{padding-top:0}#manifesto article.story:first-of-type{border-top:0}
+
+/* work: one band, three columns */
+.wrap.wide{max-width:none;padding:0 clamp(14px,2.2vw,40px)}
+#work{padding:clamp(16px,1.8vw,24px) 0}
+.band-h{font-size:clamp(24px,2vw,28px);margin:0 0 12px}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(20px,2.6vw,44px);border-top:1px solid var(--ink)}
+.col{padding:14px 0 4px}
+.col+.col{border-left:1px solid var(--rule);padding-left:clamp(20px,2.6vw,44px);margin-left:calc(-1*clamp(20px,2.6vw,44px)/2)}
+.col .ch{color:var(--ox);font-size:16px;margin:0 0 4px}
+.col h3{font-size:clamp(21px,1.6vw,24px);margin:0 0 4px;line-height:1.2}
+.col h3 a{color:var(--ink);text-decoration:none}
+.col h3 a:hover{color:var(--ox)}
+.col .meta{color:var(--ink2);font-size:16px;margin:0 0 8px}
+.col .meta strong{color:var(--ox);font-weight:700}
+.col p{margin:0 0 8px}
+.col .go{display:flex;flex-wrap:wrap;gap:0 22px}
+.col .go a{display:inline-flex;align-items:center;min-height:40px}
+.col .essays{list-style:none;padding:0;margin:0}
+.col .essays li{display:block;padding:6px 0;border-top:1px solid var(--rule)}
+.col .essays time{display:block;color:var(--ink2);font-size:15px}
+.col .essays a{color:var(--ink);text-decoration-color:var(--rule)}
+.col .essays a:hover{color:var(--ox)}
+.contact-band{border-top:1px solid var(--rule);padding:10px 0}
+.contact-band .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px}
+.contact-band .ch{color:var(--ox);font-size:16px;margin:0}
+.contact-band a{display:inline-flex;align-items:center;min-height:44px}
+.contact-band .mail{font-weight:600}
+#manifesto .after{margin:0;padding:clamp(10px,1.2vw,16px) 0;text-align:center}
+@media(max-width:900px){.cols3{grid-template-columns:minmax(0,1fr)}.col+.col{border-left:0;padding-left:0;margin-left:0;border-top:1px solid var(--rule)}}
+#manifesto{padding-bottom:0}#manifesto .after{padding:4px 0 clamp(14px,1.6vw,20px)}
+.contact-band .copy{margin-left:auto;color:var(--ink2);font-size:15px}
