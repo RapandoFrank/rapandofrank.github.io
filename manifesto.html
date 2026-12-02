@@ -116,7 +116,7 @@
   };
   addEventListener('scroll', tick, {passive: true});
   tick();
-  const land = () => { if (location.hash) { const el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); } };
+  const land = () => { if (location.hash) { const el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView({behavior: 'instant', block: 'start'}); } };
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(land);
   addEventListener('load', land);
 }
