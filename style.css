@@ -66,6 +66,14 @@ section.part{padding:clamp(32px,4vw,56px) 0;border-top:1px solid var(--rule)}
 .tplate img{display:block;width:100%;height:auto;border-radius:2px}
 .tplate figcaption{text-align:center;font-style:italic;color:var(--ink2);font-size:17px;margin-top:10px}
 
+/* about the writer, near the top */
+.intro-about{border-top:1px solid var(--rule);padding:clamp(22px,2.6vw,36px) 0}
+.about-row{display:grid;grid-template-columns:clamp(130px,12vw,190px) minmax(0,1fr);gap:clamp(20px,2.6vw,40px);align-items:center;max-width:960px}
+.portrait{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 20%;border-radius:2px;filter:saturate(.92)}
+.about-text .ch{color:var(--ox);font-size:13px;margin:0 0 6px}
+.about-text p:not(.ch){font-family:"Cormorant Garamond","EB Garamond",serif;font-size:19px;line-height:1.5;margin:0 0 8px}
+.creed{font-family:"Cormorant Garamond","EB Garamond",serif;font-style:italic;font-size:clamp(20px,1.8vw,24px);line-height:1.45;color:var(--ink);text-align:center;max-width:58ch;margin:0 auto clamp(18px,2vw,26px)}
+
 /* story rows */
 #manifesto .wrap{max-width:none;padding:0 clamp(14px,2.2vw,40px)}
 .story{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,3.2vw,56px);align-items:center;padding:clamp(18px,2vw,28px) 0;border-top:1px solid var(--rule)}
@@ -155,6 +163,7 @@ article.ch p.first::first-line{font-variant:small-caps;letter-spacing:.04em}
   .fig .l{margin:0}
 }
 @media(max-width:700px){
+  .about-row{grid-template-columns:110px minmax(0,1fr);align-items:start}
   body{font-size:18px}
   .bar{justify-content:center;position:relative;padding-top:10px}
   .bar nav{gap:0 18px;font-size:15px;justify-content:center}
